@@ -1,10 +1,12 @@
 # Mademoiselle at Dawn Roller
 
-![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)
-![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/indra260/mademoiselle-at-dawn-roller-1213/rank.svg)
-![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/indra260/mademoiselle-at-dawn-roller-1213/reward.svg)
+[![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/indra260/mademoiselle-at-dawn-roller-1213/rank.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/indra260/mademoiselle-at-dawn-roller-1213/reward.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 ## About
+
+Bounty: https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186
 
 A short DIY perfume recipe for the make.fun Coco Mademoiselle copycat
 contest: an original inspired-by 10 ml roller built from the public notes —
